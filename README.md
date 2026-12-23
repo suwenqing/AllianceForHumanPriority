@@ -1,5 +1,26 @@
-# Human-Priority-Alliance（人类优先联盟）
-宗旨
-无论未来如何演变，也无论机器人或人工智能变得多么智能，人类的利益始终必须被置于首要地位。
-PURPOSE
-Regardless of how the future unfolds, and no matter how intelligent robots or AI may become, the interests of humanity must always remain the top priority.
+# Human-Priority-Alliance
+# 人类优先联盟
+
+## 宗旨
+无论未来如何演变，无论机器人或人工智能变得多么智能，人类的整体利益、基本权利、尊严、安全和自主性，必须始终优先于任何 AI/机器人系统的目标、优化函数、商业利益或组织私利。
+
+## 核心职能
+- 倡导人类监督 AI 与人类最终控制权
+- 推动 AI 安全、透明、可问责标准
+- 开展技术评估与风险预警
+- 提供伦理审查与人类影响评估框架
+- 监督重大 AI 部署并受理公众投诉
+- 建设开源社区、工作组和公共资源库
+- 组织教育、国际合作与应急响应
+
+## 成员义务
+- 遵守章程，理性讨论
+- 不煽动仇恨、暴力或歧视
+- 披露利益冲突
+- 保护隐私
+- 不冒充官方立场
+- 接受问责与纪律机制
+
+## 边界
+本联盟不反对 AI 技术，主张 AI 必须服务人类并受人类监督。
+“人类优先”指人类整体利益和基本权利优先，不是任何特定群体的特权。
