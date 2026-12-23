@@ -109,11 +109,3 @@ It means that AI must serve humanity, remain under human oversight, and be accou
 4. AI systems should have human oversight and be correctable, auditable, and accountable.<br>AI 系统应具备人类监督、可纠正、可审计、可问责机制。
 
 5. Charter amendments must be adopted by the General Assembly or Board according to procedure.<br>章程修正须经成员大会或理事会按程序通过。
-
-## 8. Suggested README Header / README 首行建议
-
-# Alliance for Human Priority (AFHP) / 人类优先联盟
-
-> Regardless of how technology evolves, and no matter how intelligent robots or artificial intelligence become, the interests of humanity as a whole must always take precedence over the goals, optimization functions, commercial interests, or private interests of any AI or robotic system or organization.
-
-> 无论未来技术如何演变，无论机器人或人工智能变得多么智能，人类整体利益必须始终优先于任何 AI/机器人系统或组织的目标、优化函数、商业利益或私利。
